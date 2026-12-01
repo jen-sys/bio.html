@@ -1,0 +1,30 @@
+:root {
+  /* Warna — tidak ada hijau sama sekali */
+  --bg: #0a0405;
+  --blood: #a01018;
+  --flame: #ff2b2b;
+  --surface: #12070a;
+  --line: rgba(160, 16, 24, 0.55);
+  --text: #e9c4c4;
+  --muted: #9a6a6a;
+
+  /* Tipografi */
+  --font-mono: 'JetBrains Mono', 'Courier New', Courier, monospace;
+
+  /* Layer */
+  --z-rain: 0;
+  --z-vignette: 1;
+  --z-content: 2;
+  --z-trigger: 10;
+  --z-backdrop: 20;
+  --z-panel: 30;
+  --z-about: 40;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
+  --dur: 0.45s;
+
+  /* Safe area */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
